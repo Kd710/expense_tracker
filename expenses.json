@@ -1,0 +1,501 @@
+{
+    "months": {
+        "September 2025": {
+            "expenses": [
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 2,
+                    "date": "2025-09-05"
+                },
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 3,
+                    "date": "2025-09-01"
+                },
+                {
+                    "category": "Food",
+                    "amount": 100.0,
+                    "need": 3,
+                    "date": "2025-09-03"
+                },
+                {
+                    "category": "Food",
+                    "amount": 35.0,
+                    "need": 3,
+                    "date": "2025-09-03"
+                },
+                {
+                    "category": "Food",
+                    "amount": 140.0,
+                    "need": 2,
+                    "date": "2025-09-04"
+                },
+                {
+                    "category": "Food",
+                    "amount": 90.0,
+                    "need": 3,
+                    "date": "2025-09-04"
+                },
+                {
+                    "category": "Food",
+                    "amount": 60.0,
+                    "need": 3,
+                    "date": "2025-09-04"
+                },
+                {
+                    "category": "Books & Stationery",
+                    "amount": 40.0,
+                    "need": 5,
+                    "date": "2025-09-03"
+                },
+                {
+                    "category": "Food",
+                    "amount": 140.0,
+                    "need": 4,
+                    "date": "2025-09-05"
+                },
+                {
+                    "category": "Food",
+                    "amount": 60.0,
+                    "need": 3,
+                    "date": "2025-09-05"
+                },
+                {
+                    "category": "Education",
+                    "amount": 2.0,
+                    "need": 5,
+                    "date": "2025-09-05"
+                },
+                {
+                    "category": "Food",
+                    "amount": 30.0,
+                    "need": 3,
+                    "date": "2025-09-06"
+                },
+                {
+                    "category": "Food",
+                    "amount": 100.0,
+                    "need": 3,
+                    "date": "2025-09-07"
+                },
+                {
+                    "category": "Food",
+                    "amount": 10.0,
+                    "need": 3,
+                    "date": "2025-09-07"
+                },
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 3,
+                    "date": "2025-09-07"
+                },
+                {
+                    "category": "Food",
+                    "amount": 75.0,
+                    "need": 2,
+                    "date": "2025-09-09"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-10"
+                },
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 3,
+                    "date": "2025-09-11"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-11"
+                },
+                {
+                    "category": "Food",
+                    "amount": 50.0,
+                    "need": 4,
+                    "date": "2025-09-11"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 784.0,
+                    "need": 5,
+                    "date": "2025-09-12"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 80.0,
+                    "need": 4,
+                    "date": "2025-09-13"
+                },
+                {
+                    "category": "Food",
+                    "amount": 335.0,
+                    "need": 4,
+                    "date": "2025-09-13"
+                },
+                {
+                    "category": "Food",
+                    "amount": 30.0,
+                    "need": 3,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 360.0,
+                    "need": 2,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 3,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 35.0,
+                    "need": 2,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 130.0,
+                    "need": 3,
+                    "date": "2025-09-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 80.0,
+                    "need": 3,
+                    "date": "2025-09-16"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-17"
+                },
+                {
+                    "category": "Books & Stationery",
+                    "amount": 14.0,
+                    "need": 5,
+                    "date": "2025-09-17"
+                },
+                {
+                    "category": "Food",
+                    "amount": 80.0,
+                    "need": 3,
+                    "date": "2025-09-18"
+                },
+                {
+                    "category": "Food",
+                    "amount": 60.0,
+                    "need": 2,
+                    "date": "2025-09-18"
+                },
+                {
+                    "category": "Food",
+                    "amount": 50.0,
+                    "need": 3,
+                    "date": "2025-09-18"
+                },
+                {
+                    "category": "Books & Stationery",
+                    "amount": 80.0,
+                    "need": 3,
+                    "date": "2025-09-18"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 110.0,
+                    "need": 3,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 170.0,
+                    "need": 3,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 120.0,
+                    "need": 2,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 70.0,
+                    "need": 3,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 70.0,
+                    "need": 3,
+                    "date": "2025-09-19"
+                },
+                {
+                    "category": "Food",
+                    "amount": 10.0,
+                    "need": 3,
+                    "date": "2025-09-20"
+                },
+                {
+                    "category": "Food",
+                    "amount": 210.0,
+                    "need": 3,
+                    "date": "2025-09-21"
+                },
+                {
+                    "category": "Food",
+                    "amount": 130.0,
+                    "need": 3,
+                    "date": "2025-09-21"
+                },
+                {
+                    "category": "Food",
+                    "amount": 70.0,
+                    "need": 3,
+                    "date": "2025-09-22"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 338.19,
+                    "need": 5,
+                    "date": "2025-09-22"
+                },
+                {
+                    "category": "Food",
+                    "amount": 75.0,
+                    "need": 3,
+                    "date": "2025-09-23"
+                },
+                {
+                    "category": "Food",
+                    "amount": 40.0,
+                    "need": 3,
+                    "date": "2025-09-23"
+                },
+                {
+                    "category": "Food",
+                    "amount": 135.0,
+                    "need": 2,
+                    "date": "2025-09-24"
+                },
+                {
+                    "category": "Food",
+                    "amount": 300.0,
+                    "need": 3,
+                    "date": "2025-09-25"
+                },
+                {
+                    "category": "Food",
+                    "amount": 162.0,
+                    "need": 3,
+                    "date": "2025-09-26"
+                },
+                {
+                    "category": "Food",
+                    "amount": 75.0,
+                    "need": 3,
+                    "date": "2025-09-26"
+                },
+                {
+                    "category": "Food",
+                    "amount": 125.0,
+                    "need": 4,
+                    "date": "2025-09-26"
+                },
+                {
+                    "category": "Food",
+                    "amount": 120.0,
+                    "need": 2,
+                    "date": "2025-09-26"
+                },
+                {
+                    "category": "Food",
+                    "amount": 80.0,
+                    "need": 3,
+                    "date": "2025-09-27"
+                },
+                {
+                    "category": "Food",
+                    "amount": 325.0,
+                    "need": 2,
+                    "date": "2025-09-29"
+                }
+            ],
+            "total": 6125.19
+        },
+        "October 2025": {
+            "expenses": [
+                {
+                    "category": "Food",
+                    "amount": 200.0,
+                    "need": 3,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Food",
+                    "amount": 20.0,
+                    "need": 3,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 115.0,
+                    "need": 5,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 315.0,
+                    "need": 5,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Food",
+                    "amount": 100.0,
+                    "need": 5,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 413.0,
+                    "need": 5,
+                    "date": "2025-10-01"
+                },
+                {
+                    "category": "Clothes",
+                    "amount": 3000.0,
+                    "need": 4,
+                    "date": "2025-10-04"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 535.0,
+                    "need": 5,
+                    "date": "2025-10-04"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 63.0,
+                    "need": 5,
+                    "date": "2025-10-06"
+                },
+                {
+                    "category": "Food",
+                    "amount": 220.0,
+                    "need": 4,
+                    "date": "2025-10-06"
+                },
+                {
+                    "category": "Transport",
+                    "amount": 185.0,
+                    "need": 5,
+                    "date": "2025-10-06"
+                },
+                {
+                    "category": "Food",
+                    "amount": 120.0,
+                    "need": 3,
+                    "date": "2025-10-08"
+                },
+                {
+                    "category": "Food",
+                    "amount": 239.0,
+                    "need": 3,
+                    "date": "2025-10-10"
+                },
+                {
+                    "category": "Sports",
+                    "amount": 156.0,
+                    "need": 3,
+                    "date": "2025-10-10"
+                },
+                {
+                    "category": "Food",
+                    "amount": 140.0,
+                    "need": 3,
+                    "date": "2025-10-10"
+                },
+                {
+                    "category": "Food",
+                    "amount": 68.0,
+                    "need": 3,
+                    "date": "2025-10-11"
+                },
+                {
+                    "category": "Food",
+                    "amount": 86.0,
+                    "need": 3,
+                    "date": "2025-10-12"
+                },
+                {
+                    "category": "Food",
+                    "amount": 170.0,
+                    "need": 4,
+                    "date": "2025-10-12"
+                },
+                {
+                    "category": "Food",
+                    "amount": 132.0,
+                    "need": 2,
+                    "date": "2025-10-12"
+                },
+                {
+                    "category": "Food",
+                    "amount": 75.0,
+                    "need": 3,
+                    "date": "2025-10-14"
+                },
+                {
+                    "category": "Education",
+                    "amount": 30.0,
+                    "need": 5,
+                    "date": "2025-10-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 60.0,
+                    "need": 3,
+                    "date": "2025-10-15"
+                },
+                {
+                    "category": "Food",
+                    "amount": 260.0,
+                    "need": 2,
+                    "date": "2025-10-15"
+                }
+            ],
+            "total": 6702.0
+        }
+    },
+    "year_total": 12827.189999999999
+}
